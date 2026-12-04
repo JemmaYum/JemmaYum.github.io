@@ -1,0 +1,16 @@
+node_modules/
+.npm-cache/
+dist/
+.publish/
+.DS_Store
+*.log
+data/*.sqlite*
+.chrome-debug-profile/
+.env
+.env.*
+!.env.example
+*.sqlite*
+*.blend1
+*.pdf
+*.zip
+*.tmp

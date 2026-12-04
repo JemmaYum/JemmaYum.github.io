@@ -1,0 +1,526 @@
+{
+  "presets": [
+    {
+      "id": "C1CEDC-566D81-01",
+      "name": "C1CEDC-566D81-01",
+      "colorCode": "C1CEDC-566D81",
+      "createdAt": "2026-11-28T12:00:42.276Z",
+      "version": 1,
+      "environment": {
+        "skyTop": "#c1cedc",
+        "skyHorizon": "#566d81",
+        "sunIntensity": 2.1,
+        "ambientIntensity": 1.35,
+        "exposure": 1.3,
+        "sunHeight": 14,
+        "sunX": -8.8,
+        "sunZ": -48.2
+      },
+      "clouds": {
+        "opacity": 0.47,
+        "drift": 0.89,
+        "deformation": 0.64,
+        "scale": 1.3,
+        "height": -1.9,
+        "sunCloudHeight": 10.8
+      },
+      "baseEnvironment": {
+        "assetId": "environment-base-sky",
+        "version": 1
+      }
+    },
+    {
+      "id": "A4C3E5-5D5681-01",
+      "name": "A4C3E5-5D5681-01",
+      "colorCode": "A4C3E5-5D5681",
+      "createdAt": "2026-11-28T12:01:01.294Z",
+      "version": 1,
+      "environment": {
+        "skyTop": "#a4c3e5",
+        "skyHorizon": "#5d5681",
+        "sunIntensity": 2.1,
+        "ambientIntensity": 1.35,
+        "exposure": 1.3,
+        "sunHeight": 14,
+        "sunX": -8.8,
+        "sunZ": -48.2
+      },
+      "clouds": {
+        "opacity": 0.47,
+        "drift": 0.89,
+        "deformation": 0.64,
+        "scale": 1.3,
+        "height": -1.9,
+        "sunCloudHeight": 10.8
+      },
+      "baseEnvironment": {
+        "assetId": "environment-base-sky",
+        "version": 1
+      }
+    },
+    {
+      "id": "A4C3E5-896D8D-01",
+      "name": "A4C3E5-896D8D-01",
+      "colorCode": "A4C3E5-896D8D",
+      "createdAt": "2026-11-28T12:01:13.698Z",
+      "version": 1,
+      "environment": {
+        "skyTop": "#a4c3e5",
+        "skyHorizon": "#896d8d",
+        "sunIntensity": 2.1,
+        "ambientIntensity": 1.35,
+        "exposure": 1.3,
+        "sunHeight": 14,
+        "sunX": -8.8,
+        "sunZ": -48.2
+      },
+      "clouds": {
+        "opacity": 0.47,
+        "drift": 0.89,
+        "deformation": 0.64,
+        "scale": 1.3,
+        "height": -1.9,
+        "sunCloudHeight": 10.8
+      },
+      "baseEnvironment": {
+        "assetId": "environment-base-sky",
+        "version": 1
+      }
+    },
+    {
+      "id": "A4C3E5-6D8D8D-01",
+      "name": "A4C3E5-6D8D8D-01",
+      "colorCode": "A4C3E5-6D8D8D",
+      "createdAt": "2026-11-28T12:01:23.647Z",
+      "version": 1,
+      "environment": {
+        "skyTop": "#a4c3e5",
+        "skyHorizon": "#6d8d8d",
+        "sunIntensity": 2.1,
+        "ambientIntensity": 1.35,
+        "exposure": 1.3,
+        "sunHeight": 14,
+        "sunX": -8.8,
+        "sunZ": -48.2
+      },
+      "clouds": {
+        "opacity": 0.47,
+        "drift": 0.89,
+        "deformation": 0.64,
+        "scale": 1.3,
+        "height": -1.9,
+        "sunCloudHeight": 10.8
+      },
+      "baseEnvironment": {
+        "assetId": "environment-base-sky",
+        "version": 1
+      }
+    },
+    {
+      "id": "DEA4E5-6D8D8D-01",
+      "name": "DEA4E5-6D8D8D-01",
+      "colorCode": "DEA4E5-6D8D8D",
+      "createdAt": "2026-11-28T12:01:35.728Z",
+      "version": 1,
+      "environment": {
+        "skyTop": "#dea4e5",
+        "skyHorizon": "#6d8d8d",
+        "sunIntensity": 2.1,
+        "ambientIntensity": 1.35,
+        "exposure": 1.3,
+        "sunHeight": 14,
+        "sunX": -8.8,
+        "sunZ": -48.2
+      },
+      "clouds": {
+        "opacity": 0.47,
+        "drift": 0.89,
+        "deformation": 0.64,
+        "scale": 1.3,
+        "height": -1.9,
+        "sunCloudHeight": 10.8
+      },
+      "baseEnvironment": {
+        "assetId": "environment-base-sky",
+        "version": 1
+      }
+    },
+    {
+      "id": "CBA4E5-6D7D8D-01",
+      "name": "CBA4E5-6D7D8D-01",
+      "colorCode": "CBA4E5-6D7D8D",
+      "createdAt": "2026-11-28T12:02:16.836Z",
+      "version": 1,
+      "environment": {
+        "skyTop": "#cba4e5",
+        "skyHorizon": "#6d7d8d",
+        "sunIntensity": 2.1,
+        "ambientIntensity": 1.35,
+        "exposure": 0.95,
+        "sunHeight": 12.8,
+        "sunX": -8.8,
+        "sunZ": -38.4
+      },
+      "clouds": {
+        "opacity": 0.47,
+        "drift": 0.89,
+        "deformation": 0.64,
+        "scale": 1.3,
+        "height": -1.9,
+        "sunCloudHeight": 10.8
+      },
+      "baseEnvironment": {
+        "assetId": "environment-base-sky",
+        "version": 1
+      }
+    },
+    {
+      "id": "CBA4E5-868D6D-01",
+      "name": "CBA4E5-868D6D-01",
+      "colorCode": "CBA4E5-868D6D",
+      "createdAt": "2026-11-28T12:02:26.498Z",
+      "version": 1,
+      "environment": {
+        "skyTop": "#cba4e5",
+        "skyHorizon": "#868d6d",
+        "sunIntensity": 2.1,
+        "ambientIntensity": 1.35,
+        "exposure": 0.95,
+        "sunHeight": 12.8,
+        "sunX": -8.8,
+        "sunZ": -38.4
+      },
+      "clouds": {
+        "opacity": 0.47,
+        "drift": 0.89,
+        "deformation": 0.64,
+        "scale": 1.3,
+        "height": -1.9,
+        "sunCloudHeight": 10.8
+      },
+      "baseEnvironment": {
+        "assetId": "environment-base-sky",
+        "version": 1
+      }
+    },
+    {
+      "id": "E5A4DC-868D6D-01",
+      "name": "E5A4DC-868D6D-01",
+      "colorCode": "E5A4DC-868D6D",
+      "createdAt": "2026-11-28T12:02:32.264Z",
+      "version": 1,
+      "environment": {
+        "skyTop": "#e5a4dc",
+        "skyHorizon": "#868d6d",
+        "sunIntensity": 2.1,
+        "ambientIntensity": 1.35,
+        "exposure": 0.95,
+        "sunHeight": 12.8,
+        "sunX": -8.8,
+        "sunZ": -38.4
+      },
+      "clouds": {
+        "opacity": 0.47,
+        "drift": 0.89,
+        "deformation": 0.64,
+        "scale": 1.3,
+        "height": -1.9,
+        "sunCloudHeight": 10.8
+      },
+      "baseEnvironment": {
+        "assetId": "environment-base-sky",
+        "version": 1
+      }
+    },
+    {
+      "id": "F2DFB5-868D6D-01",
+      "name": "F2DFB5-868D6D-01",
+      "colorCode": "F2DFB5-868D6D",
+      "createdAt": "2026-11-28T12:02:45.648Z",
+      "version": 1,
+      "environment": {
+        "skyTop": "#f2dfb5",
+        "skyHorizon": "#868d6d",
+        "sunIntensity": 2.1,
+        "ambientIntensity": 1.35,
+        "exposure": 0.95,
+        "sunHeight": 12.8,
+        "sunX": -8.8,
+        "sunZ": -38.4
+      },
+      "clouds": {
+        "opacity": 0.47,
+        "drift": 0.89,
+        "deformation": 0.64,
+        "scale": 1.3,
+        "height": -1.9,
+        "sunCloudHeight": 10.8
+      },
+      "baseEnvironment": {
+        "assetId": "environment-base-sky",
+        "version": 1
+      }
+    },
+    {
+      "id": "F2B9B5-868D6D-01",
+      "name": "F2B9B5-868D6D-01",
+      "colorCode": "F2B9B5-868D6D",
+      "createdAt": "2026-11-28T12:02:53.249Z",
+      "version": 1,
+      "environment": {
+        "skyTop": "#f2b9b5",
+        "skyHorizon": "#868d6d",
+        "sunIntensity": 2.1,
+        "ambientIntensity": 1.35,
+        "exposure": 0.95,
+        "sunHeight": 12.8,
+        "sunX": -8.8,
+        "sunZ": -38.4
+      },
+      "clouds": {
+        "opacity": 0.47,
+        "drift": 0.89,
+        "deformation": 0.64,
+        "scale": 1.3,
+        "height": -1.9,
+        "sunCloudHeight": 10.8
+      },
+      "baseEnvironment": {
+        "assetId": "environment-base-sky",
+        "version": 1
+      }
+    },
+    {
+      "id": "F2B9B5-6D6E8D-01",
+      "name": "F2B9B5-6D6E8D-01",
+      "colorCode": "F2B9B5-6D6E8D",
+      "createdAt": "2026-11-28T12:03:13.600Z",
+      "version": 1,
+      "environment": {
+        "skyTop": "#f2b9b5",
+        "skyHorizon": "#6d6e8d",
+        "sunIntensity": 2.1,
+        "ambientIntensity": 1.35,
+        "exposure": 0.95,
+        "sunHeight": 12.8,
+        "sunX": -8.8,
+        "sunZ": -38.4
+      },
+      "clouds": {
+        "opacity": 0.47,
+        "drift": 0.89,
+        "deformation": 0.64,
+        "scale": 1.3,
+        "height": -1.9,
+        "sunCloudHeight": 10.8
+      },
+      "baseEnvironment": {
+        "assetId": "environment-base-sky",
+        "version": 1
+      }
+    },
+    {
+      "id": "FFFFFF-8C8C97-01",
+      "name": "FFFFFF-8C8C97-01",
+      "colorCode": "FFFFFF-8C8C97",
+      "createdAt": "2026-11-28T12:04:12.703Z",
+      "version": 1,
+      "environment": {
+        "skyTop": "#ffffff",
+        "skyHorizon": "#8c8c97",
+        "sunIntensity": 2.1,
+        "ambientIntensity": 1.35,
+        "exposure": 0.95,
+        "sunHeight": 12.8,
+        "sunX": -17.2,
+        "sunZ": -38.4
+      },
+      "clouds": {
+        "opacity": 0.47,
+        "drift": 1.67,
+        "deformation": 0.64,
+        "scale": 1.3,
+        "height": -1,
+        "sunCloudHeight": 8.8
+      },
+      "baseEnvironment": {
+        "assetId": "environment-base-sky",
+        "version": 1
+      }
+    },
+    {
+      "id": "FFFFFF-806071-01",
+      "name": "FFFFFF-806071-01",
+      "colorCode": "FFFFFF-806071",
+      "createdAt": "2026-11-28T12:04:32.077Z",
+      "version": 1,
+      "environment": {
+        "skyTop": "#ffffff",
+        "skyHorizon": "#806071",
+        "sunIntensity": 2.1,
+        "ambientIntensity": 1.35,
+        "exposure": 0.95,
+        "sunHeight": 12.8,
+        "sunX": -17.2,
+        "sunZ": -38.4
+      },
+      "clouds": {
+        "opacity": 0.23,
+        "drift": 1.67,
+        "deformation": 0.64,
+        "scale": 1.3,
+        "height": -1,
+        "sunCloudHeight": 8.8
+      },
+      "baseEnvironment": {
+        "assetId": "environment-base-sky",
+        "version": 1
+      }
+    },
+    {
+      "id": "FFFFFF-606480-01",
+      "name": "FFFFFF-606480-01",
+      "colorCode": "FFFFFF-606480",
+      "createdAt": "2026-11-28T12:04:38.020Z",
+      "version": 1,
+      "environment": {
+        "skyTop": "#ffffff",
+        "skyHorizon": "#606480",
+        "sunIntensity": 2.1,
+        "ambientIntensity": 1.35,
+        "exposure": 0.95,
+        "sunHeight": 12.8,
+        "sunX": -17.2,
+        "sunZ": -38.4
+      },
+      "clouds": {
+        "opacity": 0.23,
+        "drift": 1.67,
+        "deformation": 0.64,
+        "scale": 1.3,
+        "height": -1,
+        "sunCloudHeight": 8.8
+      },
+      "baseEnvironment": {
+        "assetId": "environment-base-sky",
+        "version": 1
+      }
+    },
+    {
+      "id": "FFFFFF-8EA49A-01",
+      "name": "FFFFFF-8EA49A-01",
+      "colorCode": "FFFFFF-8EA49A",
+      "createdAt": "2026-11-28T12:04:45.521Z",
+      "version": 1,
+      "environment": {
+        "skyTop": "#ffffff",
+        "skyHorizon": "#8ea49a",
+        "sunIntensity": 2.1,
+        "ambientIntensity": 1.35,
+        "exposure": 0.95,
+        "sunHeight": 12.8,
+        "sunX": -17.2,
+        "sunZ": -38.4
+      },
+      "clouds": {
+        "opacity": 0.23,
+        "drift": 1.67,
+        "deformation": 0.64,
+        "scale": 1.3,
+        "height": -1,
+        "sunCloudHeight": 8.8
+      },
+      "baseEnvironment": {
+        "assetId": "environment-base-sky",
+        "version": 1
+      }
+    },
+    {
+      "id": "FFFFFF-C7C88D-01",
+      "name": "FFFFFF-C7C88D-01",
+      "colorCode": "FFFFFF-C7C88D",
+      "createdAt": "2026-11-28T12:05:24.740Z",
+      "version": 1,
+      "environment": {
+        "skyTop": "#ffffff",
+        "skyHorizon": "#c7c88d",
+        "sunIntensity": 2.1,
+        "ambientIntensity": 1.35,
+        "exposure": 0.72,
+        "sunHeight": 8.7,
+        "sunX": 4.9,
+        "sunZ": -38.4
+      },
+      "clouds": {
+        "opacity": 0.23,
+        "drift": 1.67,
+        "deformation": 0.64,
+        "scale": 1.3,
+        "height": -1,
+        "sunCloudHeight": 8.8
+      },
+      "baseEnvironment": {
+        "assetId": "environment-base-sky",
+        "version": 1
+      }
+    },
+    {
+      "id": "FFFFFF-C8B08D-01",
+      "name": "FFFFFF-C8B08D-01",
+      "colorCode": "FFFFFF-C8B08D",
+      "createdAt": "2026-11-28T12:05:30.523Z",
+      "version": 1,
+      "environment": {
+        "skyTop": "#ffffff",
+        "skyHorizon": "#c8b08d",
+        "sunIntensity": 2.1,
+        "ambientIntensity": 1.35,
+        "exposure": 0.72,
+        "sunHeight": 8.7,
+        "sunX": 4.9,
+        "sunZ": -38.4
+      },
+      "clouds": {
+        "opacity": 0.23,
+        "drift": 1.67,
+        "deformation": 0.64,
+        "scale": 1.3,
+        "height": -1,
+        "sunCloudHeight": 8.8
+      },
+      "baseEnvironment": {
+        "assetId": "environment-base-sky",
+        "version": 1
+      }
+    },
+    {
+      "id": "9C85A8-C8B08D-01",
+      "name": "9C85A8-C8B08D-01",
+      "colorCode": "9C85A8-C8B08D",
+      "createdAt": "2026-11-28T12:05:44.142Z",
+      "version": 1,
+      "environment": {
+        "skyTop": "#9c85a8",
+        "skyHorizon": "#c8b08d",
+        "sunIntensity": 2.1,
+        "ambientIntensity": 1.35,
+        "exposure": 0.72,
+        "sunHeight": 8.7,
+        "sunX": 4.9,
+        "sunZ": -38.4
+      },
+      "clouds": {
+        "opacity": 0.23,
+        "drift": 1.67,
+        "deformation": 0.64,
+        "scale": 1.3,
+        "height": -1,
+        "sunCloudHeight": 8.8
+      },
+      "baseEnvironment": {
+        "assetId": "environment-base-sky",
+        "version": 1
+      }
+    }
+  ]
+}

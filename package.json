@@ -1,0 +1,30 @@
+{
+  "name": "mirror-lake-living-story",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=24"
+  },
+  "scripts": {
+    "dev": "vite --host 0.0.0.0",
+    "api": "node server/api.js",
+    "build": "vite build",
+    "preview": "vite preview --host 0.0.0.0",
+    "db:migrate": "node scripts/migrate-data.js",
+    "db:check": "node scripts/check-storage.js",
+    "render:about": "node scripts/render-about-foldout.js",
+    "prebuild": "npm run render:about",
+    "predev": "npm run render:about"
+  },
+  "dependencies": {
+    "gsap": "^3.14.2",
+    "lil-gui": "^0.21.0",
+    "pdfjs-dist": "^6.5.438",
+    "three": "^0.182.0"
+  },
+  "devDependencies": {
+    "playwright": "^1.65.2",
+    "vite": "^7.2.2"
+  }
+}
