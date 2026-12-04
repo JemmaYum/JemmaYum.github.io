@@ -120,7 +120,9 @@ export function createContentDial({ items, activeId, onSelect }) {
   });
   function finish(event) {
     if (!pointer || event.pointerId !== pointer.id) return;
-    const clicked = !moved && event.type === 'pointerup' ? event.target.closest('.content-dial-item') : null;
+    const hit = document.elementFromPoint(event.clientX, event.clientY);
+    const clicked = !moved && event.type === 'pointerup' && element.contains(hit)
+      ? hit.closest('.content-dial-item') : null;
     pointer = null;
     element.classList.remove('is-dragging');
     if (!touchMode) sense(event);
