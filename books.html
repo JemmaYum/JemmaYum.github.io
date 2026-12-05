@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>OMNIA · By Jemmayum</title>
+  </head>
+  <body data-mode="books">
+    <main id="app">
+      <section class="book-preview-pane" aria-label="书本效果预览">
+        <div class="book-preview-heading"><span>效果预览</span><a href="/">进入展示场景 ↗</a></div>
+        <div id="scene" aria-label="书本三维预览"></div>
+        <div class="book-preview-actions"><button id="library-view-cover" type="button">看封面</button><button id="library-view-pages" type="button">看内页</button></div>
+        <p>这里随编辑实时更新；展示页保留完整的入场与翻阅。</p>
+      </section>
+      <aside class="library-editor">
+        <header><div><span class="eyebrow">OMNIA · BOOK MAKER</span><h1>做一本书</h1></div><div><button id="library-save" class="primary" type="button">保存这本书</button><button id="library-publish" type="button">发布固定版本</button></div></header>
+        <div class="book-workspace-top"><label>当前书籍<select id="library-book"></select></label><button id="library-new" type="button">＋ 新建书</button></div>
+        <section class="book-editor-section"><div class="section-title"><span>01</span><h2>书籍信息</h2></div><div class="editor-row"><label>书名<input id="library-name" maxlength="80" placeholder="给这本书起名字" /></label><label>开本比例<select id="library-size"></select></label></div></section>
+        <section class="book-editor-section"><div class="section-title"><span>02</span><h2>配色与绸带</h2></div><div class="book-color-workspace"><div id="library-color-targets" class="book-color-targets" aria-label="选择要编辑的颜色"></div><div class="book-color-picker"><div class="book-color-picker-heading"><strong id="library-color-title">封面</strong><span id="library-color-current" class="book-color-current"></span></div><div id="library-hue-ring" class="hue-ring" aria-label="选择色相"><div id="library-sv-square" class="sv-square" aria-label="选择饱和度与明度"><i id="library-sv-cursor" class="sv-cursor"></i></div><i id="library-hue-cursor" class="hue-cursor"></i></div><label class="color-hex-label">HEX<input id="library-color-hex" type="text" inputmode="text" maxlength="7" spellcheck="false" /></label></div></div><div class="palette-source-inputs"><input id="library-palette-cover" type="color" /><input id="library-palette-paper" type="color" /><input id="library-palette-edge" type="color" /><input id="library-palette-ink" type="color" /><input id="library-ribbon-color" type="color" /></div><div class="editor-row"><label>封面材质<select id="library-cover-material"></select></label><label>绸带长度 <output id="library-ribbon-value">33%</output><input id="library-ribbon-length" type="range" min="0.12" max="0.65" step="0.01" value="0.33" /></label></div></section>
+        <section class="book-editor-section"><div class="section-title"><span>03</span><h2>封面</h2></div><label>封面版式<select id="library-cover"></select></label><div class="editor-row cover-text-fields"><label>封面主标题<input id="library-cover-title" maxlength="120" placeholder="默认使用书名" /></label><label>副标题<input id="library-cover-subtitle" maxlength="120" placeholder="可输入封面副标题" /></label></div><div id="library-window-controls" class="window-controls" hidden><div class="editor-heading"><h3>窗口位置与尺寸</h3><small>仅作用于当前版式</small></div><label>横向位置 <output id="library-window-x-value"></output><input id="library-window-x" type="range" min="0" max="100" value="0" /></label><label>纵向位置 <output id="library-window-y-value"></output><input id="library-window-y" type="range" min="0" max="100" value="0" /></label><label>宽度 <output id="library-window-width-value"></output><input id="library-window-width" type="range" min="15" max="100" value="50" /></label><label>高度 <output id="library-window-height-value"></output><input id="library-window-height" type="range" min="15" max="100" value="40" /></label></div><div class="editor-cover"><img id="library-cover-image" alt="自定义封面预览" /><div><label>填入封面的图片<input id="library-cover-upload" type="file" accept="image/png,image/jpeg,image/webp" /></label><div class="editor-row"><button id="library-cover-upload-button" type="button">保存封面图片</button><button id="library-cover-clear" type="button">移除图片</button></div></div></div></section>
+        <section class="book-editor-section pages-section"><div class="section-title"><span>04</span><h2>内页</h2></div><label>默认内页版式<select id="library-page-layout"></select></label><div class="page-import-bar"><label>批量加入图片<input id="library-batch-upload" type="file" accept="image/png,image/jpeg,image/webp" multiple /></label><button id="library-batch-upload-button" type="button">导入为页面</button><button id="library-add" type="button">＋ 空白页</button></div><div class="page-import-bar"><label>导入 PDF 文档<input id="library-pdf-upload" type="file" accept="application/pdf,.pdf" /></label><button id="library-pdf-upload-button" type="button">导入 PDF 页面</button><span class="import-hint">逐页转成图片贴图</span></div><div class="page-workspace"><div><div class="editor-heading"><h3>页面顺序</h3><small>点击选择 · 拖动排序</small></div><div id="library-pages" class="library-pages"></div></div><div class="editor-page"><div class="editor-heading"><h3>当前页面</h3><span id="library-page-number"></span></div><canvas id="library-page-canvas" aria-label="选中页面的排版预览"></canvas><img id="library-image" alt="选中页面原图" /><label>替换当前页图片<input id="library-upload" type="file" accept="image/png,image/jpeg,image/webp" /></label><div class="editor-row"><button id="library-upload-button" type="button">保存当前页图片</button><button id="library-clear" type="button">清空此页图片</button></div></div></div></section>
+        <p id="library-status" role="status"></p>
+      </aside>
+    </main>
+    <script type="module" src="/src/bookEditor.js"></script>
+  </body>
+</html>

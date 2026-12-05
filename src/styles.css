@@ -276,7 +276,7 @@ body[data-mode='books'] .library-editor { position: relative; top: auto; right: 
 .page-control-count { min-width: 76px; color: rgba(255,255,255,.91); font: 400 16px Georgia,'Times New Roman',serif; letter-spacing: .04em; text-align: center; text-shadow: 0 1px 3px rgba(18,42,56,.56); white-space: nowrap; }
 .page-control-count span { padding: 0 5px; opacity: .52; font-size: 13px; }
 .scene-hint { left: clamp(28px,7vw,112px); transform: none; }
-@media (max-width: 640px) { .page-control { bottom: 18px; height: 45px; min-width: 160px; } .page-control button { width: 35px; height: 35px; } .scene-hint { display: none; } }
+@media (max-width: 640px) { .page-control { bottom: calc(64px + env(safe-area-inset-bottom, 0px)); height: 45px; min-width: 160px; } .page-control button { width: 35px; height: 35px; } .scene-hint { display: none; } }
 
 .legal-footer { position: fixed; z-index: 8; right: clamp(18px,3vw,48px); bottom: 19px; display: grid; justify-items: end; gap: 5px; color: #fff; font: 10px/1.4 'DM Sans','PingFang SC',sans-serif; letter-spacing: .015em; text-align: right; text-shadow: 0 1px 4px rgba(23,48,62,.5); }
 .legal-footer small { font: inherit; }
@@ -293,4 +293,4 @@ body[data-mode='books'] .library-editor { position: relative; top: auto; right: 
 .legal-dialog-body { padding: 19px 29px 28px; }
 .legal-dialog-body p { margin: 0 0 16px; font: 14px/1.8 'DM Sans','PingFang SC','Microsoft YaHei',sans-serif; }
 .legal-dialog-body p:last-child { margin-bottom: 0; }
-@media (max-width: 640px) { .legal-footer { right: 15px; bottom: 105px; max-width: min(290px,calc(100vw - 30px)); font-size: 9px; } .legal-dialog-header { padding: 21px 21px 15px; } .legal-dialog h2 { font-size: 18px; } .legal-dialog-body { padding: 17px 21px 24px; } .legal-dialog-body p { font-size: 13px; } }
+@media (max-width: 640px) { .legal-footer { right: 15px; bottom: calc(12px + env(safe-area-inset-bottom, 0px)); max-width: min(290px,calc(100vw - 30px)); font-size: 9px; } .legal-dialog-header { padding: 21px 21px 15px; } .legal-dialog h2 { font-size: 18px; } .legal-dialog-body { padding: 17px 21px 24px; } .legal-dialog-body p { font-size: 13px; } }

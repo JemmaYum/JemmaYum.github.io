@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>OMNIA · By Jemmayum</title>
+    <style>
+      html, body, #hybrid-test { width: 100%; height: 100%; margin: 0; overflow: hidden; }
+      body { font: 14px/1.5 system-ui, sans-serif; background: #b7d8f0; color: #19384e; }
+      #hybrid-test, #scene { position: relative; width: 100%; height: 100%; }
+      #scene canvas { display: block; width: 100%; height: 100%; }
+      .test-panel { position: absolute; top: 20px; left: 20px; display: grid; gap: 8px; max-width: min(520px, calc(100vw - 40px)); padding: 14px 16px; border: 1px solid #ffffffaa; border-radius: 12px; background: #f4f0e7dd; box-shadow: 0 8px 30px #16344b22; }
+      .test-panel span, .test-panel small { color: #526874; }
+      .test-panel div { display: flex; gap: 8px; }
+      .test-panel button { border: 1px solid #a6b5b8; border-radius: 7px; background: #fffdf7; padding: 6px 10px; color: inherit; cursor: pointer; }
+    </style>
+  </head>
+  <body>
+    <main id="hybrid-test">
+      <div id="scene"></div>
+      <aside class="test-panel">
+        <strong>GLB 封面 + Three.js 动态内页</strong>
+        <span>自动翻页、弯曲与 Shader 溶解沿用现有实现</span>
+        <div>
+          <button id="toggle">暂停 / 继续</button> <a href="?entrance=1">重播飞入</a>
+          <button id="cover">手动翻一页</button>
+          <button id="shader">溶解 Shader</button>
+          <button id="flight">飞行路径</button>
+        </div>
+        <small id="status">加载中…</small>
+      </aside>
+    </main>
+    <script type="module" src="/src/hybrid-test.js"></script>
+  </body>
+</html>
